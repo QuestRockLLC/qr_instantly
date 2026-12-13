@@ -14,7 +14,7 @@ export async function GET(req) {
     const got = req.nextUrl.searchParams.get("token") || req.headers.get("x-report-token");
     if (got !== token) {
       return NextResponse.json(
-        { error: "unauthorized — open this page with ?token=… or set NEXT_PUBLIC_REPORT_TOKEN" },
+        { error: "unauthorized — open this page with ?token=… (server REPORT_TOKEN only; never use NEXT_PUBLIC_*)" },
         { status: 401 }
       );
     }

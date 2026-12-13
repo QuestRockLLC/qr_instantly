@@ -17,8 +17,7 @@ export default function Page() {
 
   useEffect(() => {
     const tick = setInterval(() => setSecs((s) => s + 1), 1000);
-    const publicToken = process.env.NEXT_PUBLIC_REPORT_TOKEN || "";
-    const token = new URLSearchParams(window.location.search).get("token") || publicToken;
+    const token = new URLSearchParams(window.location.search).get("token") || "";
     const q = token ? `?token=${encodeURIComponent(token)}` : "";
     const ctrl = new AbortController();
     const kill = setTimeout(() => ctrl.abort(), 90000);

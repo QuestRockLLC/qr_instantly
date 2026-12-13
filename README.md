@@ -26,7 +26,7 @@ npm run dev                  # lightweight Node server (recommended)
 
 Open http://localhost:3100 (no token needed in local dev).
 
-If you see **unauthorized**, you opened the page without `?token=` while `REPORT_TOKEN` is required in production. Add the query param or set `NEXT_PUBLIC_REPORT_TOKEN`.
+If you see **unauthorized**, you opened the page without `?token=` while `REPORT_TOKEN` is required in production. Add the query param only (never use `NEXT_PUBLIC_*` for report tokens).
 
 First Instantly pull can take 5–15 seconds; the page now shows a timer instead of hanging silently.
 
